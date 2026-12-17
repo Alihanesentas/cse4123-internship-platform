@@ -1,0 +1,4 @@
+.DS_Store
+# Office lock and temp files
+~$*
+*.tmp
