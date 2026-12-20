@@ -1,6 +1,6 @@
 # C. Economic feasibility
 
-Owner: Member 3 · POC 10.2
+Owner: Alihan · POC 10.2
 
 Perspective: the career center. Every estimate states its basis, unit and time period. Person-days come from section B.
 

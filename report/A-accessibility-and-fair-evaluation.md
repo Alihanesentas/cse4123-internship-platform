@@ -1,6 +1,6 @@
 # A. Accessibility and fair applicant evaluation
 
-Owner: Member 1 · POC 7.2
+Owner: Sümeyye · POC 7.2
 
 ## A.1 User needs and accessibility requirements
 

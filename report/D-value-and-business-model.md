@@ -1,6 +1,6 @@
 # D. Target users, value proposition and business model
 
-Owner: Member 3 · POC 10.3
+Owner: Alihan · POC 10.3
 
 ## D.1 User needs
 

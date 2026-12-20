@@ -20,12 +20,12 @@ Each member writes one part of the report and presents the same part.
 
 | Member | Report section | Presents (slides) | Time |
 |---|---|---|---|
-| Member 1 | A: Accessibility and fair evaluation (POC 7.2) | 1–4 (opening, case, A) | ~3.5 min |
-| Member 2 | B: Software project plan (POC 10.1) | 5–7 | ~2.5 min |
-| Member 3 | C: Economic feasibility (POC 10.2) and D: Business model (POC 10.3) | 8–11 | ~3.5 min |
-| Member 4 | E: Differentiation (POC 10.4), merging the final PDF | 12–14 (E, summary) | ~2.5 min |
+| [Sümeyye](members/1-sumeyye/README.md) | A: Accessibility and fair evaluation (POC 7.2) | 1–4 (opening, case, A) | ~3.5 min |
+| [Murad](members/2-murad/README.md) | B: Software project plan (POC 10.1) | 5–7 | ~2.5 min |
+| [Alihan](members/3-alihan/README.md) | C: Economic feasibility (POC 10.2) and D: Business model (POC 10.3) | 8–11 | ~3.5 min |
+| [Mahmut](members/4-mahmut/README.md) | E: Differentiation (POC 10.4), merging the final PDF | 12–14 (E, summary) | ~2.5 min |
 
-Replace "Member N" with names once everyone has confirmed.
+Open the folder behind your name first. It holds your guide (what to tell, what to know, likely questions), your transcript and a PDF of your slides. The running order and checklist are in [`docs/presentation-prep.md`](docs/presentation-prep.md).
 
 ## Sections depend on each other
 
@@ -37,19 +37,29 @@ Agree on the values in [`docs/shared-decisions.md`](docs/shared-decisions.md) fi
 
 ## Grading
 
-10 points in total. For each POC (7.2, 10.1, 10.2, 10.3, 10.4): report 1.5 points, presentation 0.5 points. The speaker notes on every slide list what that slide must cover for the rubric.
+10 points in total. For each POC (7.2, 10.1, 10.2, 10.3, 10.4): report 1.5 points, presentation 0.5 points. Each guide under `members/` says which decision that member must justify for the rubric.
 
 ## Timeline
 
 | Date | Milestone |
 |---|---|
 | 18 Dec | Shared decisions agreed (scope, day rates, primary user group) |
-| 21 Dec | Every section drafted in `report/`, slides filled in |
-| 22 Dec | Numbers cross-checked, PDF merged, timed rehearsal |
+| 20 Dec | Slides filled in, everyone practises, timed rehearsal |
+| 21 Dec | Presentation |
+| 22 Dec | Every section written in `report/`, numbers cross-checked, PDF merged |
 | 23 Dec, 23:59 | Submission |
 
 ## Working in this repository
 
-- Write your section in its Markdown file under `report/`. Commit small and often so the group can see progress.
-- `presentation/presentation.pptx` is a binary file and Git cannot merge two people's edits. Pull before you open it, tell the group when you are editing it, and commit and push as soon as you are done. Edit only your own slides.
-- Bracketed grey italic text on the slides (for example `[Need 1]`) is a placeholder: replace it before submission. Each slide's speaker notes say who presents it and what it must cover.
+Each member has a branch: `sumeyye`, `murad`, `alihan`, `mahmut`.
+
+```
+git clone https://github.com/Alihanesentas/cse4123-internship-platform.git
+cd cse4123-internship-platform
+git switch <your-branch>
+```
+
+- On your branch, edit only your own folder under `members/` and your own section under `report/`. Then open a pull request into `main`.
+- `presentation/presentation.pptx` is the only editable copy of the slides. Git cannot merge two people's edits to it, so change it only on `main`, one person at a time, and tell the group first.
+- The PDFs in `presentation/` and `members/` are exports for reading. Export them again after changing the slides.
+- This repository is public. Do not commit student IDs or other personal data; add the IDs to the cover page only in the final PDF.

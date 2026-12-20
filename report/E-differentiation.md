@@ -1,6 +1,6 @@
 # E. Differentiation and innovation
 
-Owner: Member 4 · POC 10.4
+Owner: Mahmut · POC 10.4
 
 ## E.1 Existing systems
 

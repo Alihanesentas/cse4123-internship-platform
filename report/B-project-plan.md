@@ -1,6 +1,6 @@
 # B. Software project plan
 
-Owner: Member 2 · POC 10.1
+Owner: Murad · POC 10.1
 
 ## B.1 Scope
 
