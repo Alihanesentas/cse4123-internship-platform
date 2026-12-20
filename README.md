@@ -8,7 +8,7 @@ Group assignment for **CSE4123 / CSE4125 Software Engineering**: a project and b
 
 | Deliverable | Requirement | Where |
 |---|---|---|
-| Report | One PDF covering sections A–E, 6–8 pages excluding the cover (tables count) | `report/` |
+| Report | One PDF covering sections A–E, 6–8 pages excluding the cover (tables count) | Sections in `report/`, first full draft in [`report/report-draft.pdf`](report/report-draft.pdf) |
 | Cover page | Course code; each member's name, student ID and contribution | `report/00-cover.md` |
 | Presentation | 12 minutes + 3 minutes Q&A; every member speaks and justifies at least one decision | `presentation/presentation.pptx` |
 
@@ -46,7 +46,7 @@ Agree on the values in [`docs/shared-decisions.md`](docs/shared-decisions.md) fi
 | 18 Dec | Shared decisions agreed (scope, day rates, primary user group) |
 | 20 Dec | Slides filled in, everyone practises, timed rehearsal |
 | 21 Dec | Presentation |
-| 22 Dec | Every section written in `report/`, numbers cross-checked, PDF merged |
+| 22 Dec | Each member has reviewed and revised their draft section, numbers cross-checked, PDF exported again |
 | 23 Dec, 23:59 | Submission |
 
 ## Working in this repository
